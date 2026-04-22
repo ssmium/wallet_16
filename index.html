@@ -4,6 +4,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
 <title>솔의 가계부 💰</title>
+
+<!-- 파비콘 & 홈 화면 아이콘 -->
+<link rel="icon" type="image/png" href="https://res.cloudinary.com/dpvcmcpc2/image/upload/v1776820761/icon_01_classic_ehmb1r.png">
+<link rel="apple-touch-icon" href="https://res.cloudinary.com/dpvcmcpc2/image/upload/v1776820761/icon_01_classic_ehmb1r.png">
+<link rel="apple-touch-icon" sizes="180x180" href="https://res.cloudinary.com/dpvcmcpc2/image/upload/v1776820761/icon_01_classic_ehmb1r.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="솔의 가계부">
+<meta name="theme-color" content="#3182F6">
+
 <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root {
@@ -19,6 +29,8 @@ body{font-family:'Pretendard',-apple-system,sans-serif;background:var(--bg);colo
 /* 헤더 */
 .header{background:var(--white);padding:20px 20px 0;position:sticky;top:0;z-index:100;border-bottom:1px solid var(--gray-200)}
 .header-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.header-left{display:flex;align-items:center;gap:12px}
+.header-icon{width:40px;height:40px;border-radius:10px;box-shadow:0 2px 8px rgba(49,130,246,0.25);flex-shrink:0}
 .header-title{font-size:20px;font-weight:700}
 .header-date{font-size:13px;color:var(--gray-400);font-weight:500}
 .config-btn{width:36px;height:36px;border-radius:50%;background:var(--gray-100);border:none;cursor:pointer;font-size:16px}
@@ -164,9 +176,12 @@ body{font-family:'Pretendard',-apple-system,sans-serif;background:var(--bg);colo
 <!-- 헤더 -->
 <div class="header">
   <div class="header-top">
-    <div>
-      <div class="header-title">솔의 가계부 💰</div>
-      <div class="header-date" id="headerDate"></div>
+    <div class="header-left">
+      <img class="header-icon" src="https://res.cloudinary.com/dpvcmcpc2/image/upload/v1776820761/icon_01_classic_ehmb1r.png" alt="솔의 가계부">
+      <div>
+        <div class="header-title">솔의 가계부</div>
+        <div class="header-date" id="headerDate"></div>
+      </div>
     </div>
     <button class="config-btn" onclick="openModal()">⚙️</button>
   </div>
